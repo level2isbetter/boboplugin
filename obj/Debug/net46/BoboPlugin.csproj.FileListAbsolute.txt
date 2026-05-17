@@ -1,0 +1,10 @@
+E:\Projects\bobo mods\boboplugin\bin\Debug\net46\BoboPlugin.dll
+E:\Projects\bobo mods\boboplugin\bin\Debug\net46\BoboPlugin.pdb
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.csproj.AssemblyReference.cache
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\MyPluginInfo.cs
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.AssemblyInfoInputs.cache
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.AssemblyInfo.cs
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.csproj.CoreCompileInputs.cache
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.dll
+E:\Projects\bobo mods\boboplugin\obj\Debug\net46\BoboPlugin.pdb
